@@ -13,6 +13,6 @@ jobs:
   rerun-renovate-commit-checks:
     name: Re-run Renovate commit checks
     # yamllint disable-line rule:line-length
-    uses: alunduil/renovate-config/.github/workflows/rerun-renovate-commit-checks.yml@ae6b7c49295ee16aaad16e950b52435bc65cebe0 # main
+    uses: alunduil/renovate-config/.github/workflows/rerun-renovate-commit-checks.yml@52ccc7fb1bbd7eeb3222c47b34f9f257095db1ee # main
     permissions:
       actions: write
