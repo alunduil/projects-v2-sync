@@ -14,7 +14,7 @@
     {
       "description": "Runtime dependencies, build tools and lock file maintenance rebuild dist/, which no required check runs. Drop this hold once #79's fixture board run is required",
       "matchJsonata": [
-        "depType = 'dependencies' or depName in ['esbuild', 'typescript', 'tsx'] or updateType = 'lockFileMaintenance'"
+        "depType = 'dependencies' or depName in ['esbuild', 'tsx'] or updateType = 'lockFileMaintenance'"
       ],
       "automerge": false
     }
