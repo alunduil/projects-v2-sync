@@ -16,7 +16,7 @@ jobs:
   request-renovate-run:
     name: Request a Renovate run
     # yamllint disable-line rule:line-length
-    uses: alunduil/renovate-config/.github/workflows/request-renovate-run.yml@72082490a7d0dff8b958665fa99bfeddcddffeb9 # main
+    uses: alunduil/renovate-config/.github/workflows/request-renovate-run.yml@f7b3d7770ceb8341d42d928825336ba43d1a458b # main
     permissions:
       checks: read
       issues: write
