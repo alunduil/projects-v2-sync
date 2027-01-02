@@ -193,7 +193,7 @@ jobs:
     name: Fix hooks on the Renovate branch
     # Renovate updates the pin only through the trailing `# main` comment.
     # yamllint disable-line rule:line-length
-    uses: alunduil/renovate-config/.github/workflows/fix-renovate-hooks.yml@8b185f4b004d83b6a449de70706eca658132b25e # main
+    uses: alunduil/renovate-config/.github/workflows/fix-renovate-hooks.yml@d80dcb223650b0bca45ca406da3d79ca65b5a7d7 # main
     permissions:
       contents: read
       id-token: write
